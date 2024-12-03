@@ -1,3 +1,10 @@
+**Group Members:**
+- Saksham Jain (dn5003)
+- Zeel Thakker (en7825)
+- Aryan (dc9128)
+
+
+
 # **Travel App Documentation**
 
 Welcome to the documentation for the **Travel App**! Below is an organized index with links to all sections of the project. Click on each link to explore the details.
