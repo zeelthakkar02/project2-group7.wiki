@@ -1,3 +1,14 @@
+Done By-
+Group 7
+
+Saksham Jain- dn5003
+
+Zeel thakker- en7825
+
+Aryan - dc9128
+
+
+
 # *Project Proposal: Image-based Travel Recommendation System*
 
 ## *Purpose of the Application*
